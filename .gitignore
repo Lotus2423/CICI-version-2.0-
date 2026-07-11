@@ -1,0 +1,9 @@
+release/
+dist/
+out/
+node_modules/
+*.exe
+*.msi
+*.zip
+.env
+node_modules

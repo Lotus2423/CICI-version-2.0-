@@ -1,0 +1,44 @@
+{
+  "appId": "com.cicitechnologies.cicios",
+  "productName": "CICI OS",
+  "copyright": "Copyright © 2026 CICI Technologies",
+  "directories": {
+    "output": "release",
+    "buildResources": "assets"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "backend/**/*",
+    "package.json"
+  ],
+  "asarUnpack": [
+    "backend/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "backend-dist",
+      "to": "backend",
+      "filter": [
+        "**/*"
+      ]
+    }
+  ],
+  "extraMetadata": {
+    "main": "dist-electron/main.cjs"
+  },
+  "win": {
+    "target": [
+      "nsis",
+      "portable"
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "CICI OS",
+    "deleteAppDataOnUninstall": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "profile": {
+    "name": "BOSS",
+    "language": "Hindi",
+    "preferences": {}
+  },
+  "longTerm": [
+    {
+      "key": "userName",
+      "value": "BOSS",
+      "importance": 90,
+      "timestamp": 1783000000000
+    },
+    {
+      "key": "favoriteColor",
+      "value": "Blue",
+      "importance": 85,
+      "timestamp": 1783000000000
+    },
+    {
+      "key": "girlfriend",
+      "value": "Yes",
+      "importance": 80,
+      "timestamp": 1783000000000
+    },
+    {
+      "key": "project",
+      "value": "JARVIS",
+      "importance": 95,
+      "timestamp": 1783000000000
+    },
+    {
+      "key": "robot",
+      "value": "Robot Head",
+      "importance": 90,
+      "timestamp": 1783000000000
+    },
+    {
+      "key": "language",
+      "value": "Hindi",
+      "importance": 85,
+      "timestamp": 1783000000000
+    }
+  ],
+  "episodic": [
+    {
+      "id": "ep1",
+      "description": "User created Human-Like Memory System",
+      "timestamp": 1783020000000,
+      "importance": 95
+    },
+    {
+      "id": "ep2",
+      "description": "User fixed microphone and audio levels",
+      "timestamp": 1783015000000,
+      "importance": 85
+    },
+    {
+      "id": "ep3",
+      "description": "User added camera input and integrated live video canvas",
+      "timestamp": 1783010000000,
+      "importance": 80
+    },
+    {
+      "id": "ep4",
+      "description": "User trained CICI's face recognition core module",
+      "timestamp": 1783005000000,
+      "importance": 90
+    }
+  ],
+  "working": [],
+  "skills": [
+    {
+      "trigger": "open chrome",
+      "action": "Opening Google Chrome instantly",
+      "importance": 90
+    }
+  ],
+  "preferences": [],
+  "embeddings": []
+}

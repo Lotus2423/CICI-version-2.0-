@@ -1,0 +1,31 @@
+{
+  "yt": "https://youtube.com",
+  "youtube": "https://youtube.com",
+  "google": "https://google.com",
+  "gmail": "https://mail.google.com",
+  "github": "https://github.com",
+  "chatgpt": "https://chat.openai.com",
+
+  "chrome": "chrome.exe",
+  "edge": "msedge.exe",
+  "firefox": "firefox.exe",
+
+  "code": "Code.exe",
+  "vs code": "Code.exe",
+  "vscode": "Code.exe",
+
+  "spotify": "Spotify.exe",
+  "discord": "Discord.exe",
+  "steam": "Steam.exe",
+
+  "notepad": "notepad.exe",
+  "paint": "mspaint.exe",
+  "calculator": "calc.exe",
+  "cmd": "cmd.exe",
+  "powershell": "powershell.exe",
+
+  "downloads": "%USERPROFILE%\\Downloads",
+  "desktop": "%USERPROFILE%\\Desktop",
+  "documents": "%USERPROFILE%\\Documents",
+  "pictures": "%USERPROFILE%\\Pictures"
+}

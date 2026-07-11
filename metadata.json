@@ -1,0 +1,6 @@
+{
+  "name": "CICI AI OS",
+  "description": "CICI (Intelligent Responsive Integrated System) - A next-generation futuristic AI Operating System featuring voice interaction, clap triggers, modular diagnostics, real-time widgets, notes, files, and multi-agent mission control.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

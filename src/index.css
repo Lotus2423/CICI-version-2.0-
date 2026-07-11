@@ -1,0 +1,465 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-logo {
+    font-family: 'Orbitron', sans-serif;
+  }
+  .font-ui {
+    font-family: 'Oxanium', sans-serif;
+  }
+  .font-body {
+    font-family: 'Rajdhani', sans-serif;
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Keyframe Animations for the Futuristic OS UI */
+@keyframes rotate-clockwise {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes rotate-counterclockwise {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-360deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.3; transform: scale(1); filter: blur(24px); }
+  50% { opacity: 0.6; transform: scale(1.15); filter: blur(32px); }
+}
+
+@keyframes float-ambient {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes eye-blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+
+@keyframes scan-line {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(500%); }
+}
+
+@keyframes grid-move {
+  0% { background-position: 0 0; }
+  100% { background-position: 40px 40px; }
+}
+
+@keyframes stars-twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 0.8; }
+}
+
+.animate-rotate-cw {
+  animation: rotate-clockwise 20s linear infinite;
+}
+
+.animate-rotate-cw-fast {
+  animation: rotate-clockwise 8s linear infinite;
+}
+
+.animate-rotate-ccw {
+  animation: rotate-counterclockwise 25s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float-ambient 6s ease-in-out infinite;
+}
+
+.animate-blink {
+  animation: eye-blink 5s ease-in-out infinite;
+}
+
+.animate-scan {
+  animation: scan-line 6s linear infinite;
+}
+
+.animate-twinkle {
+  animation: stars-twinkle 3s ease-in-out infinite;
+}
+
+/* Blueprint Grid Movement */
+.bg-blueprint-grid {
+  background-image: 
+    linear-gradient(rgba(0, 229, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: grid-move 30s linear infinite;
+}
+
+/* Beautiful Premium Dot Grid Pattern (As seen in reference image) */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(139, 92, 246, 0.1) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Frosted glass cards - Upgraded with premium violet-dark depth */
+.frosted-panel {
+  background: rgba(10, 6, 26, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
+
+.frosted-panel-active {
+  background: rgba(15, 8, 38, 0.75);
+  border-color: rgba(168, 85, 247, 0.4);
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Highly Polished Glow Panels inspired by reference image */
+.glow-panel-indigo {
+  background: rgba(10, 6, 26, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(99, 102, 241, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+.glow-panel-magenta {
+  background: rgba(15, 6, 26, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(236, 72, 153, 0.25);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(236, 72, 153, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+/* Text glow */
+.text-glow-primary {
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.6), 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+.text-glow-success {
+  text-shadow: 0 0 10px rgba(0, 255, 149, 0.6);
+}
+
+.text-glow-danger {
+  text-shadow: 0 0 10px rgba(255, 77, 109, 0.6);
+}
+
+/* -------------------------------------------------------------
+   IRIS FLUID SPECTRUM CORE & SOUNDWAVE ANIMATIONS
+   ------------------------------------------------------------- */
+@keyframes pure-spin-cw {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pure-spin-ccw {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.animate-spin-cw {
+  animation: pure-spin-cw 8s linear infinite;
+}
+
+.animate-spin-cw-fast {
+  animation: pure-spin-cw 4s linear infinite;
+}
+
+.animate-spin-ccw {
+  animation: pure-spin-ccw 10s linear infinite;
+}
+
+.animate-spin-ccw-fast {
+  animation: pure-spin-ccw 5s linear infinite;
+}
+
+/* High-Fidelity Siri/Gemini Conic Plasma Spectrums */
+.spectrum-listening {
+  background: conic-gradient(from 0deg, #00E5FF, #2979FF, #00FF95, #EC4899, #00E5FF);
+}
+
+.spectrum-thinking {
+  background: conic-gradient(from 0deg, #FF4D6D, #A855F7, #FFC857, #EC4899, #FF4D6D);
+}
+
+.spectrum-speaking {
+  background: conic-gradient(from 0deg, #00E5FF, #EC4899, #A855F7, #00FF95, #00E5FF);
+}
+
+.spectrum-happy {
+  background: conic-gradient(from 0deg, #10B981, #F59E0B, #EC4899, #00E5FF, #10B981);
+}
+
+.spectrum-error {
+  background: conic-gradient(from 0deg, #EF4444, #7F1D1D, #EF4444);
+}
+
+.spectrum-idle-blue {
+  background: conic-gradient(from 0deg, #00E5FF, #2979FF, #A855F7, #00FF95, #00E5FF);
+}
+
+.spectrum-idle-purple {
+  background: conic-gradient(from 0deg, #EC4899, #A855F7, #8B5CF6, #00E5FF, #EC4899);
+}
+
+.spectrum-idle-emerald {
+  background: conic-gradient(from 0deg, #06B6D4, #10B981, #34D399, #00FF95, #06B6D4);
+}
+
+.spectrum-idle-amber {
+  background: conic-gradient(from 0deg, #EF4444, #F59E0B, #FBBF24, #EF4444);
+}
+
+.spectrum-idle-crimson {
+  background: conic-gradient(from 0deg, #F43F5E, #EF4444, #991B1B, #F43F5E);
+}
+
+.spectrum-idle-mono {
+  background: conic-gradient(from 0deg, #9CA3AF, #F3F4F6, #D1D5DB, #9CA3AF);
+}
+
+@keyframes fluid-morph-1 {
+  0%, 100% {
+    border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+  }
+  33% {
+    border-radius: 70% 30% 52% 48% / 60% 40% 60% 40%;
+  }
+  66% {
+    border-radius: 30% 70% 40% 60% / 40% 60% 40% 60%;
+  }
+}
+
+@keyframes fluid-morph-2 {
+  0%, 100% {
+    border-radius: 50% 50% 30% 70% / 50% 60% 40% 50%;
+  }
+  50% {
+    border-radius: 70% 30% 60% 40% / 40% 50% 60% 50%;
+  }
+}
+
+@keyframes shift-spectrum {
+  0% {
+    background-position: 0% 50%;
+    transform: rotate(0deg);
+  }
+  50% {
+    background-position: 100% 50%;
+    transform: rotate(180deg);
+  }
+  100% {
+    background-position: 0% 50%;
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse-ring-wave {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+    filter: blur(4px);
+  }
+  50% {
+    opacity: 0.4;
+    filter: blur(12px);
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+    filter: blur(20px);
+  }
+}
+
+@keyframes eye-vibrate {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-1.5px, 1px); }
+  40% { transform: translate(1px, -1px); }
+  60% { transform: translate(-1px, -1.5px); }
+  80% { transform: translate(1.5px, 1px); }
+}
+
+.animate-fluid-1 {
+  animation: fluid-morph-1 9s ease-in-out infinite;
+}
+
+.animate-fluid-2 {
+  animation: fluid-morph-2 6s ease-in-out infinite;
+}
+
+.animate-spectrum {
+  animation: shift-spectrum 15s linear infinite;
+}
+
+.animate-spectrum-fast {
+  animation: shift-spectrum 6s linear infinite;
+}
+
+.animate-soundwave {
+  animation: pulse-ring-wave 3s cubic-bezier(0.1, 0.8, 0.3, 1) infinite;
+}
+
+.animate-soundwave-delayed {
+  animation: pulse-ring-wave 3s cubic-bezier(0.1, 0.8, 0.3, 1) infinite;
+  animation-delay: 1.5s;
+}
+
+.animate-vibrate-subtle {
+  animation: eye-vibrate 0.15s ease-in-out infinite;
+}
+
+/* Glass/gloss overlay on the core to give 3D depth */
+.liquid-core-overlay {
+  background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0) 60%);
+  mix-blend-mode: overlay;
+}
+
+/* Expressive AI Eye Animations */
+@keyframes eye-speak-left {
+  0%, 100% { transform: scaleY(1); }
+  25% { transform: scaleY(0.75); }
+  50% { transform: scaleY(1.3); }
+  75% { transform: scaleY(0.85); }
+}
+
+@keyframes eye-speak-right {
+  0%, 100% { transform: scaleY(1); }
+  30% { transform: scaleY(1.35); }
+  60% { transform: scaleY(0.65); }
+  90% { transform: scaleY(1.1); }
+}
+
+@keyframes eye-listen-glow {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 4px currentColor); }
+  50% { transform: scale(1.08, 0.94); filter: drop-shadow(0 0 10px currentColor); }
+}
+
+@keyframes eye-thinking-glide {
+  0%, 100% { transform: translateX(0) scaleY(1); }
+  25% { transform: translateX(-2px) scaleY(0.9); }
+  50% { transform: translateX(0) scaleY(1.1); }
+  75% { transform: translateX(2px) scaleY(0.9); }
+}
+
+@keyframes eye-happy-bounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-3px) scale(1.05); }
+}
+
+.animate-eye-speak-left {
+  animation: eye-speak-left 0.7s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-eye-speak-right {
+  animation: eye-speak-right 0.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-eye-listen {
+  animation: eye-listen-glow 1.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-eye-thinking {
+  animation: eye-thinking-glide 2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-eye-happy {
+  animation: eye-happy-bounce 1s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Flattered Backlighting and Dynamic Light Leak animations */
+@keyframes aurora-slow-spin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.18); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes light-leak-pulse {
+  0%, 100% { opacity: 0.55; filter: blur(65px) brightness(0.9); }
+  50% { opacity: 0.9; filter: blur(85px) brightness(1.3); }
+}
+
+@keyframes float-lively {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+  33% { transform: translateY(-14px) rotate(-4deg) scale(1.03); }
+  66% { transform: translateY(8px) rotate(4deg) scale(0.97); }
+}
+
+.animate-aurora-spin {
+  animation: aurora-slow-spin 10s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-aurora-spin-reverse {
+  animation: aurora-slow-spin 14s cubic-bezier(0.4, 0, 0.2, 1) infinite reverse;
+}
+
+.animate-light-leak {
+  animation: light-leak-pulse 5s ease-in-out infinite;
+}
+
+.animate-float-lively {
+  animation: float-lively 7s ease-in-out infinite;
+}
+
+/* Dynamic grow-glow color spectrum animation */
+@keyframes dynamic-grow-glow-color {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.5), 0 0 30px rgba(139, 92, 246, 0.3);
+    border-color: rgba(6, 182, 212, 0.4);
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 25px rgba(236, 72, 153, 0.8), 0 0 50px rgba(6, 182, 212, 0.6);
+    border-color: rgba(236, 72, 153, 0.7);
+    filter: hue-rotate(180deg);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.5), 0 0 30px rgba(139, 92, 246, 0.3);
+    border-color: rgba(6, 182, 212, 0.4);
+    filter: hue-rotate(360deg);
+  }
+}
+
+.animate-dynamic-grow {
+  animation: dynamic-grow-glow-color 4s ease-in-out infinite;
+}
+
+/* Custom entrance animations */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-in-down {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.35s ease-out forwards;
+}
+
+.animate-slide-in-down {
+  animation: slide-in-down 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+
+

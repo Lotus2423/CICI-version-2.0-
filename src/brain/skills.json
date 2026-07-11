@@ -1,0 +1,59 @@
+{
+  "skills": [
+    {
+      "id": "skill001",
+      "name": "Open Jarvis Project",
+      "trigger": [
+        "jarvis project kholo",
+        "open jarvis project",
+        "start jarvis"
+      ],
+      "steps": [
+        {
+          "type": "open_app",
+          "value": "Code.exe"
+        },
+        {
+          "type": "wait",
+          "value": 1000
+        },
+        {
+          "type": "open_folder",
+          "value": "D:\\Projects\\Jarvis"
+        },
+        {
+          "type": "terminal_cmd",
+          "value": "npm run dev"
+        }
+      ]
+    },
+    {
+      "id": "skill002",
+      "name": "Start My Coding Setup",
+      "trigger": [
+        "start coding",
+        "let's code",
+        "coding environment ready karo",
+        "start my coding setup"
+      ],
+      "steps": [
+        {
+          "type": "open_app",
+          "value": "Chrome.exe"
+        },
+        {
+          "type": "browser_url",
+          "value": "https://github.com"
+        },
+        {
+          "type": "open_app",
+          "value": "VS Code"
+        },
+        {
+          "type": "terminal_cmd",
+          "value": "npm run dev"
+        }
+      ]
+    }
+  ]
+}

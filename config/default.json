@@ -1,0 +1,48 @@
+{
+  "app": {
+    "name": "CICI OS",
+    "version": "3.0.0",
+    "debug": false
+  },
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "ws_path": "/ws"
+  },
+  "voice": {
+    "wake_word": "hey cici",
+    "vad_threshold": 0.5,
+    "stt_model": "faster-whisper",
+    "tts_engine": "kokoro",
+    "language": "en-IN"
+  },
+  "memory": {
+    "sqlite_path": "backend/memory.db",
+    "chroma_path": "backend/chroma_db",
+    "embedding_model": "all-MiniLM-L6-v2"
+  },
+  "vision": {
+    "camera_device": 0,
+    "face_detection": true,
+    "hand_detection": true,
+    "gesture_detection": true
+  },
+  "automation": {
+    "enabled": true,
+    "pyautogui_failsafe": true
+  },
+  "plugins": {
+    "enabled": true,
+    "directory": "plugins"
+  },
+  "security": {
+    "keyring_service": "cici-os",
+    "validate_commands": true
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/backend.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  }
+}

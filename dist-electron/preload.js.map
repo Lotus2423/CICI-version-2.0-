@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../electron/preload.ts"],
+  "sourcesContent": ["import { contextBridge, ipcRenderer } from \"electron\";\n\ncontextBridge.exposeInMainWorld(\"ciciDesktop\", {\n  getBackendStatus: () => ipcRenderer.invoke(\"cici:get-backend-status\"),\n  restartBackend: () => ipcRenderer.invoke(\"cici:restart-backend\"),\n  setLoginStartup: (enabled: boolean) => ipcRenderer.invoke(\"cici:set-login-startup\", enabled),\n  getLoginStartup: () => ipcRenderer.invoke(\"cici:get-login-startup\"),\n  onListeningChange: (callback: (state: { enabled: boolean }) => void) => {\n    const listener = (_event: unknown, state: { enabled: boolean }) => callback(state);\n    ipcRenderer.on(\"cici:listening\", listener);\n    return () => ipcRenderer.removeListener(\"cici:listening\", listener);\n  },\n});\n"],
+  "mappings": ";AAAA,sBAA2C;AAE3C,8BAAc,kBAAkB,eAAe;AAAA,EAC7C,kBAAkB,MAAM,4BAAY,OAAO,yBAAyB;AAAA,EACpE,gBAAgB,MAAM,4BAAY,OAAO,sBAAsB;AAAA,EAC/D,iBAAiB,CAAC,YAAqB,4BAAY,OAAO,0BAA0B,OAAO;AAAA,EAC3F,iBAAiB,MAAM,4BAAY,OAAO,wBAAwB;AAAA,EAClE,mBAAmB,CAAC,aAAoD;AACtE,UAAM,WAAW,CAAC,QAAiB,UAAgC,SAAS,KAAK;AACjF,gCAAY,GAAG,kBAAkB,QAAQ;AACzC,WAAO,MAAM,4BAAY,eAAe,kBAAkB,QAAQ;AAAA,EACpE;AACF,CAAC;",
+  "names": []
+}
